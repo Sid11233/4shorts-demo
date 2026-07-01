@@ -1,0 +1,11 @@
+{
+  "name": "sheffield-to-paradise",
+  "version": "1.0.0",
+  "description": "Sheffield to Paradise — a Mauritius travel discovery site.",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve public",
+    "start": "npx serve public"
+  },
+  "license": "UNLICENSED"
+}
